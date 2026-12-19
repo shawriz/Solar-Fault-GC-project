@@ -1,0 +1,82 @@
+[Stage 0] acc 84.80% macroF1 72.61% bin 95.33% | size 44.772 MB (gz 41.677) | lat 8.31 ms | 25.8 J/1k | train 16.28 Wh | BELOW threshold
+  right after pruning to 50%: test acc 0.8257
+  ep 01 loss 0.6205 val acc 0.8150 f1 0.6550
+  ep 02 loss 0.6116 val acc 0.8257 f1 0.6784
+  ep 03 loss 0.5872 val acc 0.8340 f1 0.6891
+  ep 04 loss 0.5513 val acc 0.8397 f1 0.7024
+  ep 05 loss 0.5265 val acc 0.8453 f1 0.7122
+  ep 06 loss 0.5110 val acc 0.8433 f1 0.7038
+[GC-1] acc 84.77% macroF1 72.42% bin 95.27% | size 44.772 MB (gz 24.944) | lat 9.44 ms | 25.4 J/1k | train 2.61 Wh | BELOW threshold
+  right after pruning to 75%: test acc 0.6660
+  ep 01 loss 0.6031 val acc 0.8257 f1 0.6860
+  ep 02 loss 0.5720 val acc 0.8290 f1 0.6931
+  ep 03 loss 0.5438 val acc 0.8377 f1 0.6965
+  ep 04 loss 0.5133 val acc 0.8423 f1 0.7089
+  ep 05 loss 0.5073 val acc 0.8443 f1 0.7134
+  ep 06 loss 0.4969 val acc 0.8430 f1 0.7191
+[GC-2] acc 84.27% macroF1 70.72% bin 94.83% | size 44.772 MB (gz 14.478) | lat 9.34 ms | 26.1 J/1k | train 2.60 Wh | BELOW threshold
+see https://github.com/pytorch/ao/issues/2259 for more details
+see https://github.com/pytorch/ao/issues/2259 for more details
+[GC-3] acc 84.17% macroF1 71.49% bin 94.77% | size 11.375 MB (gz 4.384) | lat 3.84 ms | 3.7 J/1k | train 0.03 Wh | BELOW threshold
+done
+[stage0_simplecnn] ep 01 loss 1.7392 acc 0.5127 | val acc 0.5773 f1 0.1799 | 20s
+[stage0_simplecnn] ep 02 loss 1.4452 acc 0.6056 | val acc 0.6467 f1 0.2696 | 40s
+[stage0_simplecnn] ep 03 loss 1.3041 acc 0.6453 | val acc 0.6603 f1 0.2923 | 59s
+[stage0_simplecnn] ep 04 loss 1.2390 acc 0.6684 | val acc 0.6627 f1 0.3324 | 79s
+[stage0_simplecnn] ep 05 loss 1.2026 acc 0.6763 | val acc 0.7073 f1 0.4280 | 98s
+[stage0_simplecnn] ep 06 loss 1.1809 acc 0.6859 | val acc 0.6593 f1 0.3914 | 117s
+[stage0_simplecnn] ep 07 loss 1.1478 acc 0.6931 | val acc 0.7187 f1 0.4630 | 138s
+[stage0_simplecnn] ep 08 loss 1.1026 acc 0.7129 | val acc 0.7073 f1 0.4772 | 158s
+[stage0_simplecnn] ep 09 loss 1.0858 acc 0.7180 | val acc 0.7507 f1 0.5435 | 177s
+[stage0_simplecnn] ep 10 loss 1.0661 acc 0.7236 | val acc 0.7497 f1 0.5255 | 196s
+[stage0_simplecnn] ep 11 loss 1.0307 acc 0.7380 | val acc 0.7370 f1 0.5353 | 216s
+[stage0_simplecnn] ep 12 loss 1.0119 acc 0.7409 | val acc 0.7613 f1 0.5270 | 236s
+[stage0_simplecnn] ep 13 loss 0.9853 acc 0.7519 | val acc 0.7257 f1 0.4979 | 256s
+[stage0_simplecnn] ep 14 loss 0.9835 acc 0.7515 | val acc 0.7580 f1 0.5525 | 277s
+[stage0_simplecnn] ep 15 loss 0.9580 acc 0.7587 | val acc 0.7730 f1 0.5588 | 296s
+[stage0_simplecnn] ep 16 loss 0.9465 acc 0.7639 | val acc 0.7770 f1 0.5804 | 316s
+[stage0_simplecnn] ep 17 loss 0.9279 acc 0.7724 | val acc 0.7753 f1 0.5646 | 336s
+[stage0_simplecnn] ep 18 loss 0.9112 acc 0.7786 | val acc 0.7823 f1 0.5817 | 356s
+[stage0_simplecnn] ep 19 loss 0.8956 acc 0.7807 | val acc 0.7887 f1 0.6068 | 377s
+[stage0_simplecnn] ep 20 loss 0.8784 acc 0.7907 | val acc 0.7930 f1 0.6102 | 397s
+[stage0_simplecnn] ep 21 loss 0.8744 acc 0.7914 | val acc 0.8027 f1 0.6218 | 417s
+[stage0_simplecnn] ep 22 loss 0.8647 acc 0.7929 | val acc 0.7953 f1 0.6159 | 438s
+[stage0_simplecnn] ep 23 loss 0.8462 acc 0.8026 | val acc 0.7950 f1 0.6057 | 458s
+[stage0_simplecnn] ep 24 loss 0.8332 acc 0.8075 | val acc 0.8017 f1 0.6204 | 480s
+[stage0_simplecnn] ep 25 loss 0.8211 acc 0.8126 | val acc 0.8043 f1 0.6316 | 499s
+[stage0_simplecnn] ep 26 loss 0.8197 acc 0.8103 | val acc 0.8070 f1 0.6382 | 519s
+[stage0_simplecnn] ep 27 loss 0.7982 acc 0.8187 | val acc 0.8123 f1 0.6430 | 540s
+[stage0_simplecnn] ep 28 loss 0.7943 acc 0.8201 | val acc 0.8173 f1 0.6455 | 560s
+[stage0_simplecnn] ep 29 loss 0.7819 acc 0.8244 | val acc 0.8137 f1 0.6383 | 580s
+[stage0_simplecnn] ep 30 loss 0.7765 acc 0.8259 | val acc 0.8140 f1 0.6517 | 600s
+[stage0_simplecnn] ep 31 loss 0.7673 acc 0.8314 | val acc 0.8160 f1 0.6478 | 621s
+[stage0_simplecnn] ep 32 loss 0.7669 acc 0.8309 | val acc 0.8173 f1 0.6500 | 641s
+[stage0_simplecnn] ep 33 loss 0.7673 acc 0.8335 | val acc 0.8173 f1 0.6555 | 660s
+[stage0_simplecnn] ep 34 loss 0.7601 acc 0.8352 | val acc 0.8183 f1 0.6550 | 680s
+[stage0_simplecnn] ep 35 loss 0.7611 acc 0.8351 | val acc 0.8173 f1 0.6560 | 700s
+[stage0_simplecnn] TEST acc 0.8257 macroF1 0.6834 | binary acc 0.9323 | energy 3.47 Wh, CO2 2.42 g, time 11.7 min
+[Stage 0] acc 82.57% macroF1 68.34% bin 93.23% | size 2.552 MB (gz 2.368) | lat 1.42 ms | 6.8 J/1k | train 3.47 Wh | BELOW threshold
+  right after pruning to 50%: test acc 0.8260
+  ep 01 loss 0.7915 val acc 0.8103 f1 0.6443
+  ep 02 loss 0.7869 val acc 0.8130 f1 0.6539
+  ep 03 loss 0.7793 val acc 0.8167 f1 0.6584
+  ep 04 loss 0.7690 val acc 0.8163 f1 0.6487
+  ep 05 loss 0.7591 val acc 0.8213 f1 0.6540
+  ep 06 loss 0.7539 val acc 0.8190 f1 0.6494
+[GC-1] acc 82.47% macroF1 67.53% bin 93.63% | size 2.552 MB (gz 1.401) | lat 1.14 ms | 7.0 J/1k | train 0.54 Wh | BELOW threshold
+  right after pruning to 75%: test acc 0.7900
+  ep 01 loss 0.8077 val acc 0.8180 f1 0.6607
+  ep 02 loss 0.7848 val acc 0.8147 f1 0.6506
+  ep 03 loss 0.7752 val acc 0.8120 f1 0.6478
+  ep 04 loss 0.7711 val acc 0.8180 f1 0.6583
+  ep 05 loss 0.7707 val acc 0.8177 f1 0.6559
+  ep 06 loss 0.7655 val acc 0.8183 f1 0.6523
+[GC-2] acc 82.20% macroF1 67.24% bin 93.23% | size 2.552 MB (gz 0.808) | lat 1.24 ms | 6.8 J/1k | train 0.55 Wh | BELOW threshold
+see https://github.com/pytorch/ao/issues/2259 for more details
+see https://github.com/pytorch/ao/issues/2259 for more details
+[GC-3] acc 82.27% macroF1 66.85% bin 92.83% | size 0.688 MB (gz 0.259) | lat 0.47 ms | 0.5 J/1k | train 0.01 Wh | BELOW threshold
+done
+simplecnn {'params': 634348, 'macs_m': 27.3132, 'size_mb': 2.5522, 'latency_ms': 1.2329, 'throughput': 2803.2734, 'joule_per_1k': 6.4011, 'acc': 0.7847, 'f1': 0.6392}
+solarlitenet {'params': 207800, 'macs_m': 13.2135, 'size_mb': 0.8928, 'latency_ms': 1.7103, 'throughput': 1987.0088, 'joule_per_1k': 9.0058, 'acc': 0.7807, 'f1': 0.6494}
+solarlitenet_noattn {'params': 159708, 'macs_m': 13.1663, 'size_mb': 0.6917, 'latency_ms': 1.3619, 'throughput': 2103.6399, 'joule_per_1k': 8.5256, 'acc': 0.772, 'f1': 0.6311}
+ALLDONE

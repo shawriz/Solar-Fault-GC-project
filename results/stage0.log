@@ -1,0 +1,38 @@
+[codecarbon INFO @ 21:47:48] offline tracker init
+[codecarbon WARNING @ 21:47:48] Multiple instances of codecarbon are allowed to run at the same time.
+[stage0_resnet18] ep 01 loss 1.6404 acc 0.5319 | val acc 0.6107 f1 0.2378 | 186s
+[stage0_resnet18] ep 02 loss 1.3365 acc 0.6331 | val acc 0.6557 f1 0.3133 | 322s
+[stage0_resnet18] ep 03 loss 1.2406 acc 0.6626 | val acc 0.6710 f1 0.3649 | 410s
+[stage0_resnet18] ep 04 loss 1.1706 acc 0.6828 | val acc 0.6763 f1 0.4424 | 499s
+[stage0_resnet18] ep 05 loss 1.1079 acc 0.7015 | val acc 0.6870 f1 0.4122 | 584s
+[stage0_resnet18] ep 06 loss 1.0683 acc 0.7128 | val acc 0.7243 f1 0.4817 | 665s
+[stage0_resnet18] ep 07 loss 1.0267 acc 0.7300 | val acc 0.7293 f1 0.4770 | 748s
+[stage0_resnet18] ep 08 loss 0.9881 acc 0.7424 | val acc 0.7347 f1 0.5385 | 831s
+[stage0_resnet18] ep 09 loss 0.9710 acc 0.7467 | val acc 0.7473 f1 0.5151 | 916s
+[stage0_resnet18] ep 10 loss 0.9409 acc 0.7606 | val acc 0.7493 f1 0.5441 | 1007s
+[stage0_resnet18] ep 11 loss 0.9208 acc 0.7650 | val acc 0.7583 f1 0.5251 | 1097s
+[stage0_resnet18] ep 12 loss 0.8943 acc 0.7764 | val acc 0.7613 f1 0.5685 | 1306s
+[stage0_resnet18] ep 13 loss 0.8633 acc 0.7866 | val acc 0.7820 f1 0.5920 | 1396s
+[stage0_resnet18] ep 14 loss 0.8563 acc 0.7899 | val acc 0.7893 f1 0.6104 | 1482s
+[stage0_resnet18] ep 15 loss 0.8326 acc 0.8002 | val acc 0.7963 f1 0.6062 | 1568s
+[stage0_resnet18] ep 16 loss 0.8200 acc 0.8026 | val acc 0.7737 f1 0.5777 | 1655s
+[stage0_resnet18] ep 17 loss 0.7927 acc 0.8099 | val acc 0.7730 f1 0.5829 | 1743s
+[stage0_resnet18] ep 18 loss 0.7817 acc 0.8166 | val acc 0.7943 f1 0.6528 | 1827s
+[stage0_resnet18] ep 19 loss 0.7650 acc 0.8223 | val acc 0.8053 f1 0.6325 | 1911s
+[stage0_resnet18] ep 20 loss 0.7436 acc 0.8343 | val acc 0.7993 f1 0.6405 | 1995s
+[stage0_resnet18] ep 21 loss 0.7302 acc 0.8349 | val acc 0.8143 f1 0.6590 | 2084s
+[stage0_resnet18] ep 22 loss 0.7128 acc 0.8420 | val acc 0.8197 f1 0.6644 | 2172s
+[stage0_resnet18] ep 23 loss 0.6900 acc 0.8499 | val acc 0.8257 f1 0.6790 | 2261s
+[stage0_resnet18] ep 24 loss 0.6630 acc 0.8611 | val acc 0.8213 f1 0.6627 | 2354s
+[stage0_resnet18] ep 25 loss 0.6526 acc 0.8649 | val acc 0.8277 f1 0.6833 | 2447s
+[stage0_resnet18] ep 26 loss 0.6395 acc 0.8668 | val acc 0.8263 f1 0.6719 | 2540s
+[stage0_resnet18] ep 27 loss 0.6187 acc 0.8784 | val acc 0.8370 f1 0.6999 | 2634s
+[stage0_resnet18] ep 28 loss 0.5999 acc 0.8856 | val acc 0.8443 f1 0.7038 | 2723s
+[stage0_resnet18] ep 29 loss 0.5830 acc 0.8904 | val acc 0.8417 f1 0.6964 | 2811s
+[stage0_resnet18] ep 30 loss 0.5668 acc 0.8947 | val acc 0.8410 f1 0.7025 | 2902s
+[stage0_resnet18] ep 31 loss 0.5511 acc 0.9046 | val acc 0.8447 f1 0.7036 | 2991s
+[stage0_resnet18] ep 32 loss 0.5385 acc 0.9106 | val acc 0.8443 f1 0.7004 | 3081s
+[stage0_resnet18] ep 33 loss 0.5362 acc 0.9115 | val acc 0.8467 f1 0.7113 | 3172s
+[stage0_resnet18] ep 34 loss 0.5255 acc 0.9169 | val acc 0.8460 f1 0.7124 | 3266s
+[stage0_resnet18] ep 35 loss 0.5260 acc 0.9136 | val acc 0.8460 f1 0.7128 | 3359s
+[stage0_resnet18] TEST acc 0.8480 macroF1 0.7261 | binary acc 0.9533 | energy 16.28 Wh, CO2 11.33 g, time 56.0 min
